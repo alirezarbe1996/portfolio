@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import VideoLinks from "@/app/VideoLinks";
+import Header from "@/app/Header";
 
 export const metadata: Metadata = {
   title: "Alireza Rabiei — Full-Stack Developer",
@@ -23,6 +24,7 @@ const principles = [
 export default function Home() {
   return (
     <main className="root-main">
+      <Header/>
       {/* Background blobs */}
       <div className="blob blob-1" />
       <div className="blob blob-2" />

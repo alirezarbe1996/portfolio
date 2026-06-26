@@ -19,6 +19,7 @@
 
   --accent:    #6c8cff;         /* cool indigo-blue */
   --accent-2:  #a78bfa;         /* violet for variety */
+  --violet:        #9b72ff;
   --accent-glow: rgba(108, 140, 255, 0.18);
 
   --radius-card: 16px;
@@ -41,7 +42,14 @@ body {
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
+::-webkit-scrollbar {
+  display: none;
+}
 
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
 /* ─────────────────────────────────────────
    Background blobs
 ───────────────────────────────────────── */
@@ -50,7 +58,16 @@ body {
   min-height: 100vh;
   overflow: hidden;
 }
-
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  width: 0%;
+  background: linear-gradient(90deg, var(--accent), var(--violet));
+  z-index: 100;
+  transition: width 0.1s linear;
+}
 .blob {
   position: fixed;
   border-radius: 50%;
